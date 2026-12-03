@@ -14,7 +14,7 @@ Home (/), Services (/services/, one section per service), About (/about/), Servi
 - Images: `src/images/` (WebP)
 
 ## Estimate form
-Netlify Forms (form name "estimate"). After the first deploy, set the notification email in Netlify: Forms > estimate > Form notifications. Successful sends go to /thank-you/.
+Sent through FormSubmit (formsubmit.co), not Netlify Forms, because Netlify form detection is not enabled on this site. Requests are emailed to the "email" address in `src/_data/site.json`. The very first submission sends a one-time "Activate form" email to that inbox; nothing is delivered until someone clicks it. Successful sends go to /thank-you/. Hidden settings (subject line, redirect, spam trap) are at the top of the form in `src/contact.njk`.
 
 ## Before launch
 All placeholders are filled. No GA4 ID is set (leave "ga4" blank in site.json until there is one). Check site.url in site.json matches the live domain (www or not).
